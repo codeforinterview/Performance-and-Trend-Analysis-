@@ -27,5 +27,5 @@ Tools used🛠️
 # Outcome🚀
 This project demonstrates end-to-end business analysis skills, including data visualization, performance tracking, and insight generation for strategic decision-making
 
-# Screenshot(Demo) of the Dashboard
-https://github.com/codeforinterview/Performance-and-Trend-Analysis-/blob/main/image.png
+# Preview of the Dashboard
+![Dashboard Preview](https://github.com/codeforinterview/Performance-and-Trend-Analysis-/blob/main/image.png)
